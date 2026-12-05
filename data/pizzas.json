@@ -1,58 +1,8 @@
 {
  "restaurant": "Randevú Étterem",
  "orderUrl": "https://randifutar.hu/",
- "updatedAt": "2026-11-21T17:44:00+00:00",
+ "updatedAt": "2026-12-05T17:17:50+00:00",
  "pizzas": [
-  {
-   "id": "afrodite--a-honap-pizzaja",
-   "name": "Afrodité",
-   "number": null,
-   "subtitle": null,
-   "isNew": false,
-   "badge": "A hónap pizzája",
-   "base": {
-    "label": "paradicsomos",
-    "group": "paradicsomos",
-    "raw": "olasz házi paradicsomszósz"
-   },
-   "toppings": [
-    {
-     "label": "füstölt bacon",
-     "keys": [
-      "füstölt bacon",
-      "bacon"
-     ]
-    },
-    {
-     "label": "füstölt sonka",
-     "keys": [
-      "füstölt sonka",
-      "sonka"
-     ]
-    },
-    {
-     "label": "ananász",
-     "keys": [
-      "ananász"
-     ]
-    },
-    {
-     "label": "mozzarella",
-     "keys": [
-      "mozzarella"
-     ]
-    }
-   ],
-   "spicy": false,
-   "description": "Afrodité Pizza: Nápolyi pizzatészta, olasz házi paradicsomszósz, füstölt bacon, füstölt sonka, ananász csíkok, mozzarella",
-   "sizes": [
-    {
-     "cm": null,
-     "price": 3590,
-     "productId": 495480
-    }
-   ]
-  },
   {
    "id": "blody-mary--akcio",
    "name": "Blody Mary",
@@ -143,6 +93,65 @@
      "cm": null,
      "price": 2990,
      "productId": 520450
+    }
+   ]
+  },
+  {
+   "id": "mimir--a-honap-pizzaja",
+   "name": "Mimir",
+   "number": null,
+   "subtitle": null,
+   "isNew": false,
+   "badge": "A hónap pizzája",
+   "base": {
+    "label": "tejfölös",
+    "group": "tejfölös",
+    "raw": "tejfölös alap"
+   },
+   "toppings": [
+    {
+     "label": "füstölt szalonna",
+     "keys": [
+      "füstölt szalonna",
+      "szalonna",
+      "bacon"
+     ]
+    },
+    {
+     "label": "kolbász",
+     "keys": [
+      "kolbász"
+     ]
+    },
+    {
+     "label": "lilahagyma",
+     "keys": [
+      "lilahagyma",
+      "hagyma"
+     ]
+    },
+    {
+     "label": "csípős paprika (választható)",
+     "keys": [
+      "csípős paprika (választható)",
+      "erős paprika",
+      "paprika"
+     ]
+    },
+    {
+     "label": "mozzarella",
+     "keys": [
+      "mozzarella"
+     ]
+    }
+   ],
+   "spicy": true,
+   "description": "Mimir Pizza: Nápolyi pizzatészta, tejfölös alap, pirított füstölt szalonna, kolbász, lilahagyma, választható csípős paprika, mozzarella",
+   "sizes": [
+    {
+     "cm": null,
+     "price": 3490,
+     "productId": 495480
     }
    ]
   },
